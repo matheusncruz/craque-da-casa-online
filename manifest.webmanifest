@@ -1,0 +1,16 @@
+{
+ "name": "Craque da Casa",
+ "short_name": "Craque",
+ "description": "Carreira de futebol para jogar com os amigos.",
+ "lang": "pt-BR",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b7a43",
+ "theme_color": "#0b7a43",
+ "categories": ["games", "sports"],
+ "icons": [
+  {"src": "./upload-965309d70bab39df.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "./upload-965309d70bab39df.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
