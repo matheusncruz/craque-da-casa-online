@@ -1,6 +1,6 @@
 {
- "name": "Craque da Casa",
- "short_name": "Craque",
+ "name": "No Auge",
+ "short_name": "No Auge",
  "description": "Carreira de futebol para jogar com os amigos.",
  "lang": "pt-BR",
  "start_url": "./",
@@ -10,7 +10,7 @@
  "theme_color": "#0b7a43",
  "categories": ["games", "sports"],
  "icons": [
-  {"src": "./upload-965309d70bab39df.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-  {"src": "./upload-965309d70bab39df.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  {"src": "./upload-f9d2566e4e72f0ab.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "./upload-f9d2566e4e72f0ab.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
  ]
 }
